@@ -1,0 +1,12 @@
+{
+  "name": "Lezen B1 · NT2 Programma I",
+  "short_name": "Lezen B1",
+  "description": "Transfergerichte training voor Staatsexamen NT2 Lezen Programma I.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5fb",
+  "theme_color": "#2a124f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
