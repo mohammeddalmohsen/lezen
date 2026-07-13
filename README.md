@@ -2,15 +2,9 @@
 
 Static React/Vite build for GitHub Pages.
 
-## Deploy on GitHub Pages
-
-1. Create a new GitHub repository.
-2. Upload all files from this folder to the repository root.
-3. Go to Settings > Pages.
-4. Under Build and deployment, choose:
-   - Source: Deploy from a branch
-   - Branch: main
-   - Folder: / root
-5. Save and wait until GitHub gives the Pages URL.
+Language behavior:
+- Arabic browser language: Arabic interface and right-side menu.
+- Dutch or any other browser language: Dutch interface and left-side menu.
+- Exam texts and questions stay in Dutch.
 
 This is a private educational training platform by Al-Mohsen and is not an official CvTE website.
